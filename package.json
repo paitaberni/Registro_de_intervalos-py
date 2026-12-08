@@ -1,0 +1,17 @@
+{
+  "name": "registro-intervalos-js",
+  "version": "1.0.0",
+  "description": "Gestión de intervalos de tiempo con JavaScript",
+  "main": "app setIntervalo.js",
+  "scripts": {
+    "start": "node setIntervalo.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "intervalos",
+    "tiempo",
+    "gestion"
+  ],
+  "author": "Usuario",
+  "license": "MIT"
+}
